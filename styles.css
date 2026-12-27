@@ -86,3 +86,30 @@ h1 span {
   line-height: 1.5;
   color: white;
 }
+
+@media (max-width: 960px) {
+  .navbar,
+  .menu ul {
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
+  .menu ul {
+    padding: 0;
+    list-style: none;
+  }
+
+  .menu,
+  .search {
+    max-width: 100%;
+  }
+
+  .srch {
+    min-width: 0;
+  }
+
+  .content h1 {
+    font-size: clamp(20px, 6vw, 36px);
+    overflow-wrap: anywhere;
+  }
+}
